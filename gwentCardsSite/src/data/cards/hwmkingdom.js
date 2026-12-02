@@ -6,6 +6,12 @@ export const hwmkingdom = [
       image: "/cards/kollektor.jpg",
     },
   ],
-  [],
+  [
+    {
+      id: 1,
+      name: "Паровоз Брюстер",
+      image: "/cards/parovoz.png",
+    },
+  ],
   [],
 ];

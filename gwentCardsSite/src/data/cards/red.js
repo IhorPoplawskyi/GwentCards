@@ -15,6 +15,11 @@ export const red = [
       name: "Безухий",
       image: "/cards/bezuhiy.png",
     },
+    {
+      id: 4,
+      name: "Филателист",
+      image: "/cards/filatelist.png",
+    },
   ],
   [
     {
